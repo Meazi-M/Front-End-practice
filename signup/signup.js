@@ -13,7 +13,7 @@ function buttonfun(){
     }
     else if(password!=ConfirmP){
         txtt=document.getElementById("alertmessage");
-        txtt.innerText="password doesnt match0";
+        txtt.innerText="password doesnt match";
     }
     else if (checkbox.checked){
         //alert("signup sucessful");
@@ -24,7 +24,7 @@ function buttonfun(){
     }
     else {
          txtt=document.getElementById("alertmessage");
-         txtt.innerText="make sure you agree with the terms and policies";f
+         txtt.innerText="make sure you agree with the terms and policies";
        // alert("make sure you agree with the terms and policies");
        
        
